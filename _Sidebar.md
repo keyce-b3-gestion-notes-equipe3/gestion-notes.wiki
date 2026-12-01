@@ -1,6 +1,6 @@
 ### Navigation
 
-- [[Accueil|Home]]
+- [[Home]]
 - [[Installation]]
 - [[Conventions de l'équipe|Conventions-de-lequipe]]
 - [[Journal des incidents|Journal-des-incidents]]
